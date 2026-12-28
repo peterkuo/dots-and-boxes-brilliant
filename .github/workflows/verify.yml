@@ -1,0 +1,23 @@
+name: Verify Web App
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Static, offline & brilliant unit verification
+        run: node --test tools/verify.mjs tests/dots-and-boxes-brilliant.test.mjs
+      - name: Headless browser smoke test (desktop + mobile)
+        run: |
+          npm install --no-save playwright
+          npx playwright install chromium
+          node ../webapp-kit/tools/stability-smoke.mjs .
