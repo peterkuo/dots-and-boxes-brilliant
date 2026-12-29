@@ -12,3 +12,7 @@
   - Round 1：89/100（1 項 P1：`#2`/`#3` 評估徽章覆蓋虛線 `②`/`③` 圓標；已以 `ghostFutureEdges` 抑制重疊徽章，並將手機 `move-list` 改為容器內捲動）
   - Round 2：**PASS · 98 / 100（0 P0, 0 P1）**
 - **本機預覽指令**：`node C:\projects\webApp\dots-and-boxes-brilliant\tools\preview.mjs`
+
+## 2026-12-29 多語增量（v002）
+
+修正網址語言優先、阿語方向及模式、空棋譜用詞。依 R234 r2 核對 18 語入口、德語與阿語切換及已存偏好，已重建 offline.html。verify、嚴格 lint、smoke 通過。由 v001 升至 v002。僅複驗此變動及直接影響，未重評整款。

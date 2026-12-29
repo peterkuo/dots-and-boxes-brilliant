@@ -781,7 +781,7 @@
       const isOppAdj = mode === 'ai' && level < 6 && !(lastEval.exact && activeSt.edgesRemaining <= 6);
       const headline = lastEval.exact
         ? `${t('exactTag')}: ${formatExactOutcome(lastEval.exactAdvantageFirst)}`
-        : `${sideName(Engine.FIRST)} ${pct1}% · ${sideName(Engine.SECOND)} ${pct2}%${isOppAdj ? ` (vs Lv.${level})` : ''}`;
+        : `${sideName(Engine.FIRST)} ${pct1}% · ${sideName(Engine.SECOND)} ${pct2}%${isOppAdj ? ` (${t('opponentLevel').replace('{lv}', String(level))})` : ''}`;
       const topRow = document.createElement('div');
       topRow.className = 'eval-top-row';
       const headSpan = document.createElement('span');
@@ -1738,15 +1738,18 @@
       sel.appendChild(opt);
     }
     const saved = readSavedLang();
-    sel.value = saved && (saved === 'auto' || MSGS[saved]) ? saved : 'auto';
+    sel.value = matchLanguage(new URLSearchParams(location.search).get('lang')) || (saved && Object.hasOwn(MSGS, saved) ? saved : 'auto');
+    autoOpt.textContent = t('autoDetect');
     sel.addEventListener('change', () => {
       writeSavedLang(sel.value);
       const firstOpt = sel.querySelector('option[value="auto"]');
       if (firstOpt) firstOpt.textContent = t('autoDetect');
       document.documentElement.lang = getLang();
+      document.documentElement.dir = getLang() === 'ar' ? 'rtl' : 'ltr';
       applyTranslations();
     });
     document.documentElement.lang = getLang();
+    document.documentElement.dir = getLang() === 'ar' ? 'rtl' : 'ltr';
   }
 
   function handleUrlParams() {
