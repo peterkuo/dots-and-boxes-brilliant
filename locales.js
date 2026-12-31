@@ -206,7 +206,8 @@ const messages = {
     "bgWalnut": "Study dark wood",
     "bgCharcoal": "Midnight charcoal",
     "bgCustom": "Custom color",
-    "evalBasisNote": "Win% reflects opponent difficulty on Lv.1–5; Lv.6, two-player, and study use objective engine win%."
+    "evalBasisNote": "Win% reflects opponent difficulty on Lv.1–5; Lv.6, two-player, and study use objective engine win%.",
+    "feedback": "Report issue / suggestion / wish"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -413,7 +414,8 @@ const messages = {
     "bgWalnut": "書房深茶木",
     "bgCharcoal": "深夜炭墨",
     "bgCustom": "自訂顏色",
-    "evalBasisNote": "單人 Lv.1–5 評估勝率會依對手難度換算；Lv.6、雙人與打譜顯示客觀引擎勝率。"
+    "evalBasisNote": "單人 Lv.1–5 評估勝率會依對手難度換算；Lv.6、雙人與打譜顯示客觀引擎勝率。",
+    "feedback": "回報問題／建議／敲碗"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -620,7 +622,8 @@ const messages = {
     "bgWalnut": "书房深茶木",
     "bgCharcoal": "深夜炭墨",
     "bgCustom": "自定义颜色",
-    "evalBasisNote": "单人 Lv.1–5 评估胜率会按对手难度换算；Lv.6、双人与打谱显示客观引擎胜率。"
+    "evalBasisNote": "单人 Lv.1–5 评估胜率会按对手难度换算；Lv.6、双人与打谱显示客观引擎胜率。",
+    "feedback": "反馈问题／建议／许愿"
   },
   "ja": {
     "name": "日本語",
@@ -827,7 +830,8 @@ const messages = {
     "bgWalnut": "書斎ダークウッド",
     "bgCharcoal": "ミッドナイト墨",
     "bgCustom": "カスタム色",
-    "evalBasisNote": "Lv.1–5の勝率は相手の強さを反映し、Lv.6・対人・棋譜研究は客観評価です。"
+    "evalBasisNote": "Lv.1–5の勝率は相手の強さを反映し、Lv.6・対人・棋譜研究は客観評価です。",
+    "feedback": "不具合報告・ご提案・リクエスト"
   },
   "ko": {
     "name": "한국어",
@@ -1034,7 +1038,8 @@ const messages = {
     "bgWalnut": "다크 우드",
     "bgCharcoal": "미드나잇 차콜",
     "bgCustom": "사용자 지정 색",
-    "evalBasisNote": "Lv.1–5 승률은 상대 난이도를 반영하며 Lv.6·대인전·복기는 객관적 엔진 승률입니다."
+    "evalBasisNote": "Lv.1–5 승률은 상대 난이도를 반영하며 Lv.6·대인전·복기는 객관적 엔진 승률입니다.",
+    "feedback": "문제 신고 / 제안 / 새 앱 요청"
   },
   "es": {
     "name": "Español",
@@ -1241,7 +1246,8 @@ const messages = {
     "bgWalnut": "Madera oscura",
     "bgCharcoal": "Carbón nocturno",
     "bgCustom": "Color personalizado",
-    "evalBasisNote": "En Nv.1–5 el % refleja la fuerza rival; en Nv.6, 2 jugadores y estudio es objetivo."
+    "evalBasisNote": "En Nv.1–5 el % refleja la fuerza rival; en Nv.6, 2 jugadores y estudio es objetivo.",
+    "feedback": "Reportar problema / sugerencia / idea"
   },
   "pt": {
     "name": "Português",
@@ -1448,7 +1454,8 @@ const messages = {
     "bgWalnut": "Madeira escura",
     "bgCharcoal": "Carvão noturno",
     "bgCustom": "Cor personalizada",
-    "evalBasisNote": "No Nv.1–5 a taxa reflete o nível rival; no Nv.6, 2 jogadores e estudo é objetiva."
+    "evalBasisNote": "No Nv.1–5 a taxa reflete o nível rival; no Nv.6, 2 jogadores e estudo é objetiva.",
+    "feedback": "Relatar problema / sugestão / ideia"
   },
   "fr": {
     "name": "Français",
@@ -1655,7 +1662,8 @@ const messages = {
     "bgWalnut": "Bois sombre",
     "bgCharcoal": "Charbon nocturne",
     "bgCustom": "Couleur personnalisée",
-    "evalBasisNote": "Niv.1–5 reflète la force adverse ; Niv.6, 2 joueurs et étude sont objectifs."
+    "evalBasisNote": "Niv.1–5 reflète la force adverse ; Niv.6, 2 joueurs et étude sont objectifs.",
+    "feedback": "Signaler un bug / suggestion / idée"
   },
   "de": {
     "name": "Deutsch",
@@ -1862,7 +1870,8 @@ const messages = {
     "bgWalnut": "Dunkles Holz",
     "bgCharcoal": "Mitternachtskohle",
     "bgCustom": "Eigene Farbe",
-    "evalBasisNote": "Stufe 1–5 berücksichtigt die Gegnerstärke; Stufe 6, 2 Spieler & Studium sind objektiv."
+    "evalBasisNote": "Stufe 1–5 berücksichtigt die Gegnerstärke; Stufe 6, 2 Spieler & Studium sind objektiv.",
+    "feedback": "Problem melden / Vorschlag / Wunsch"
   },
   "it": {
     "name": "Italiano",
@@ -2069,7 +2078,8 @@ const messages = {
     "bgWalnut": "Legno scuro",
     "bgCharcoal": "Carbone notturno",
     "bgCustom": "Colore personalizzato",
-    "evalBasisNote": "Lv.1–5 riflette la forza avversaria; Lv.6, 2 giocatori e studio sono oggettivi."
+    "evalBasisNote": "Lv.1–5 riflette la forza avversaria; Lv.6, 2 giocatori e studio sono oggettivi.",
+    "feedback": "Segnala problema / suggerimento / idea"
   },
   "ru": {
     "name": "Русский",
@@ -2276,7 +2286,8 @@ const messages = {
     "bgWalnut": "Тёмное дерево",
     "bgCharcoal": "Ночной уголь",
     "bgCustom": "Свой цвет",
-    "evalBasisNote": "На ур. 1–5 учитывается сила соперника; ур. 6, 2 игрока и разбор объективны."
+    "evalBasisNote": "На ур. 1–5 учитывается сила соперника; ур. 6, 2 игрока и разбор объективны.",
+    "feedback": "Сообщить о проблеме / идея / пожелание"
   },
   "tr": {
     "name": "Türkçe",
@@ -2483,7 +2494,8 @@ const messages = {
     "bgWalnut": "Koyu ahşap",
     "bgCharcoal": "Gece kömürü",
     "bgCustom": "Özel renk",
-    "evalBasisNote": "Sv.1–5 rakip gücünü yansıtır; Sv.6, 2 oyuncu ve analiz nesnel oran gösterir."
+    "evalBasisNote": "Sv.1–5 rakip gücünü yansıtır; Sv.6, 2 oyuncu ve analiz nesnel oran gösterir.",
+    "feedback": "Sorun bildir / öneri / yeni uygulama isteği"
   },
   "ar": {
     "name": "العربية",
@@ -2690,7 +2702,8 @@ const messages = {
     "bgWalnut": "خشب داكن",
     "bgCharcoal": "فحمي ليلي",
     "bgCustom": "لون مخصص",
-    "evalBasisNote": "المستويات 1–5 تعكس قوة الخصم؛ المستوى 6 واللعب الثنائي والدراسة تقييم موضوعي."
+    "evalBasisNote": "المستويات 1–5 تعكس قوة الخصم؛ المستوى 6 واللعب الثنائي والدراسة تقييم موضوعي.",
+    "feedback": "الإبلاغ عن مشكلة / اقتراح / أمنية"
   },
   "hi": {
     "name": "हिन्दी",
@@ -2897,7 +2910,8 @@ const messages = {
     "bgWalnut": "गहरी लकड़ी",
     "bgCharcoal": "रात्रि चारकोल",
     "bgCustom": "कस्टम रंग",
-    "evalBasisNote": "स्तर 1–5 प्रतिद्वंद्वी क्षमता दिखाता है; स्तर 6, 2-खिलाड़ी और अध्ययन निष्पक्ष हैं।"
+    "evalBasisNote": "स्तर 1–5 प्रतिद्वंद्वी क्षमता दिखाता है; स्तर 6, 2-खिलाड़ी और अध्ययन निष्पक्ष हैं।",
+    "feedback": "समस्या रिपोर्ट / सुझाव / नए ऐप का अनुरोध"
   },
   "bn": {
     "name": "বাংলা",
@@ -3104,7 +3118,8 @@ const messages = {
     "bgWalnut": "গাঢ় কাঠ",
     "bgCharcoal": "রাতের চারকোল",
     "bgCustom": "কাস্টম রঙ",
-    "evalBasisNote": "স্তর ১–৫ প্রতিপক্ষের মান দেখায়; স্তর ৬, ২-খেলোয়াড় ও অধ্যয়ন নিরপেক্ষ।"
+    "evalBasisNote": "স্তর ১–৫ প্রতিপক্ষের মান দেখায়; স্তর ৬, ২-খেলোয়াড় ও অধ্যয়ন নিরপেক্ষ।",
+    "feedback": "সমস্যা জানান / পরামর্শ / নতুন অ্যাপের অনুরোধ"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -3311,7 +3326,8 @@ const messages = {
     "bgWalnut": "Kayu gelap",
     "bgCharcoal": "Arang malam",
     "bgCustom": "Warna kustom",
-    "evalBasisNote": "Lv.1–5 menyesuaikan kekuatan lawan; Lv.6, 2 pemain & studi bersifat objektif."
+    "evalBasisNote": "Lv.1–5 menyesuaikan kekuatan lawan; Lv.6, 2 pemain & studi bersifat objektif.",
+    "feedback": "Laporkan masalah / saran / ide aplikasi"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -3518,7 +3534,8 @@ const messages = {
     "bgWalnut": "Gỗ tối",
     "bgCharcoal": "Than đêm",
     "bgCustom": "Màu tùy chỉnh",
-    "evalBasisNote": "Cấp 1–5 tính theo sức đối thủ; Cấp 6, 2 người và xem ván là đánh giá khách quan."
+    "evalBasisNote": "Cấp 1–5 tính theo sức đối thủ; Cấp 6, 2 người và xem ván là đánh giá khách quan.",
+    "feedback": "Báo lỗi / góp ý / đề xuất ứng dụng"
   },
   "th": {
     "name": "ไทย",
@@ -3725,7 +3742,8 @@ const messages = {
     "bgWalnut": "ไม้เข้ม",
     "bgCharcoal": "ถ่านยามค่ำ",
     "bgCustom": "สีที่กำหนดเอง",
-    "evalBasisNote": "ระดับ 1–5 ปรับตามคู่ต่อสู้ ส่วนระดับ 6 เล่น 2 คน และศึกษาเกมเป็นค่าประเมินกลาง"
+    "evalBasisNote": "ระดับ 1–5 ปรับตามคู่ต่อสู้ ส่วนระดับ 6 เล่น 2 คน และศึกษาเกมเป็นค่าประเมินกลาง",
+    "feedback": "แจ้งปัญหา / ข้อเสนอแนะ / ขอแอปใหม่"
   }
 };
 
